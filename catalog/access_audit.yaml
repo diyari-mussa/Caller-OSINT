@@ -1,0 +1,622 @@
+version: 1
+method: Public Google Play listing via Jina Reader; claims are not app tests
+country: US
+checked_at: '2026-12-31T11:58:05+00:00'
+apps:
+  ai.naam.android.app:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: unknown
+    ads: unknown
+    url: https://play.google.com/store/apps/details?id=ai.naam.android.app&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:11+00:00'
+  app.source.getcontact:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=app.source.getcontact&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:11+00:00'
+  apps.mobile.number.traker.callerId:
+    status: unavailable
+    error: Listing description not available
+    url: https://play.google.com/store/apps/details?id=apps.mobile.number.traker.callerId&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:13+00:00'
+  callerfind.number.locator:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=callerfind.number.locator&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:13+00:00'
+  com.allinone.callerid:
+    status: unavailable
+    error: Listing description not available
+    url: https://play.google.com/store/apps/details?id=com.allinone.callerid&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:14+00:00'
+  com.arqamapp.android:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.arqamapp.android&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:14+00:00'
+  com.autovity.reversephonenumberlookup:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.autovity.reversephonenumberlookup&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:16+00:00'
+  com.beenverified.android:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: unknown
+    url: https://play.google.com/store/apps/details?id=com.beenverified.android&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:16+00:00'
+  com.blockcall.callerid.spamcallblocker:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: unknown
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.blockcall.callerid.spamcallblocker&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:17+00:00'
+  com.callapp.contacts:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.callapp.contacts&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:17+00:00'
+  com.callblocker.whocalledme:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: unknown
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.callblocker.whocalledme&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:19+00:00'
+  com.callerid.block:
+    status: unavailable
+    error: Listing description not available
+    url: https://play.google.com/store/apps/details?id=com.callerid.block&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:19+00:00'
+  com.callerid.realcaller.callrecording.contactsbackup.showcaller.cloudbackup:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.callerid.realcaller.callrecording.contactsbackup.showcaller.cloudbackup&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:20+00:00'
+  com.callerid.truefinder.spamblocker:
+    status: unavailable
+    error: Listing description not available
+    url: https://play.google.com/store/apps/details?id=com.callerid.truefinder.spamblocker&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:20+00:00'
+  com.callerid.trueid.name.location.numberlocator:
+    status: unavailable
+    error: Listing description not available
+    url: https://play.google.com/store/apps/details?id=com.callerid.trueid.name.location.numberlocator&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:21+00:00'
+  com.cascadialabs.who:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: unknown
+    url: https://play.google.com/store/apps/details?id=com.cascadialabs.who&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:22+00:00'
+  com.clever.co.apps.developers.reverse_phone_Lookup:
+    status: unavailable
+    error: Listing description not available
+    url: https://play.google.com/store/apps/details?id=com.clever.co.apps.developers.reverse_phone_Lookup&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:23+00:00'
+  com.eyecon.global:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.eyecon.global&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:23+00:00'
+  com.freedataservices.truepeoplesearch:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: free
+      evidence:
+      - 'free: Do a free reverse phone lookup, free people search or free address lookup and get a free
+        background check instantly.'
+      - 'free: Find out who they are right now with our free reverse lookup tool.'
+      - 'free: Yes, you can do a free reverse phone lookup.'
+    in_app_purchases: unknown
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.freedataservices.truepeoplesearch&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:25+00:00'
+  com.g705:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.g705&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:25+00:00'
+  com.grus.callblocker:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: free
+      evidence:
+      - 'free: ● Free Phone number search without limitations'
+    in_app_purchases: unknown
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.grus.callblocker&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:26+00:00'
+  com.hotcodes.numberbox:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: unknown
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.hotcodes.numberbox&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:26+00:00'
+  com.lightsoft.yemenphonebook:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: unknown
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.lightsoft.yemenphonebook&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:28+00:00'
+  com.mbit.callerid.dailer.spamcallblocke:
+    status: unavailable
+    error: Listing description not available
+    url: https://play.google.com/store/apps/details?id=com.mbit.callerid.dailer.spamcallblocke&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:27+00:00'
+  com.melissa.lookupsmobileapp:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: free
+      evidence:
+      - 'free: Free Lookups for Person, Address, Business, Property, Phone, Email and Much More'
+    in_app_purchases: unknown
+    ads: unknown
+    url: https://play.google.com/store/apps/details?id=com.melissa.lookupsmobileapp&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:29+00:00'
+  com.mobiles.numberbookdirectory:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: free
+      evidence:
+      - 'free: Sync your contacts to unlock Friends of friends and People you may know, earn extra free
+        searches every day, and keep a backup you can restore on a new phone.'
+      - 'free: Free: daily searches with ads.'
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.mobiles.numberbookdirectory&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:29+00:00'
+  com.neptune.infotech.numberlookup:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: unknown
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.neptune.infotech.numberlookup&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:41+00:00'
+  com.nfo.me.android:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.nfo.me.android&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:41+00:00'
+  com.numberguru:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: unknown
+    url: https://play.google.com/store/apps/details?id=com.numberguru&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:42+00:00'
+  com.okdme.menoma3ay:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: unknown
+    url: https://play.google.com/store/apps/details?id=com.okdme.menoma3ay&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:42+00:00'
+  com.orave.ReverseLookup:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: free
+      evidence:
+      - 'free: Reverse Lookup is a free reverse phone number lookup app that enables users to look up
+        phone numbers to find the name or Caller ID, county/parish, carrier, zip code, phone type, and
+        city/state associated with that number.'
+      - 'free: 💰 Perform completely free reverse phone lookup and caller id lookup.'
+      - 'free: This free reverse phone lookup app requires no subscription, no login, and no in-app purchases!'
+    in_app_purchases: unknown
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.orave.ReverseLookup&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:54+00:00'
+  com.peoplefinders:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: unknown
+    url: https://play.google.com/store/apps/details?id=com.peoplefinders&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:44+00:00'
+  com.phonenumbercallerID.numberlookup.callerIDtrue.callapp:
+    status: unavailable
+    error: Listing description not available
+    url: https://play.google.com/store/apps/details?id=com.phonenumbercallerID.numberlookup.callerIDtrue.callapp&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:55+00:00'
+  com.reverse.PhoneLookup:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: free
+      evidence:
+      - 'free: rLookup is a free reverse phone lookup tool to help you find out who is calling by locating
+        caller''s name, Caller ID, or other relevant details.'
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.reverse.PhoneLookup&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:56+00:00'
+  com.reversenumberlookup.app:
+    status: available
+    account:
+      value: none
+      evidence:
+      - 'none: No Login Required – Start instantly, no sign-up needed.'
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: unknown
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.reversenumberlookup.app&hl=en&gl=US
+    checked_at: '2026-12-31T11:56:57+00:00'
+  com.reversephone.android:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: unknown
+    url: https://play.google.com/store/apps/details?id=com.reversephone.android&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:08+00:00'
+  com.skiily.www.phonereveal:
+    status: available
+    account:
+      value: none
+      evidence:
+      - 'none: No account required, and completely free to use.'
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: unknown
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.skiily.www.phonereveal&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:09+00:00'
+  com.syncme.syncmeapp:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.syncme.syncmeapp&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:09+00:00'
+  com.truecaller:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.truecaller&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:22+00:00'
+  com.truecaller.callerid.callername:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.truecaller.callerid.callername&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:11+00:00'
+  com.truecaller.slim:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: unknown
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.truecaller.slim&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:21+00:00'
+  com.truvio.caller:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: unknown
+    url: https://play.google.com/store/apps/details?id=com.truvio.caller&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:22+00:00'
+  com.turkcell.sesplus:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: unknown
+    ads: unknown
+    url: https://play.google.com/store/apps/details?id=com.turkcell.sesplus&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:24+00:00'
+  com.uni.tech.numberlookup:
+    status: available
+    account:
+      value: none
+      evidence:
+      - 'none: No Login Needed: Start using the app immediately without any complicated sign-up process.'
+    search:
+      value: free
+      evidence:
+      - 'free: 100% Free Search: Enjoy unlimited number lookups at no cost.'
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.uni.tech.numberlookup&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:24+00:00'
+  com.webascender.callerid:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: unknown
+    url: https://play.google.com/store/apps/details?id=com.webascender.callerid&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:35+00:00'
+  com.whitepages.search:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.whitepages.search&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:35+00:00'
+  com.whos.teamdevcallingme:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=com.whos.teamdevcallingme&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:37+00:00'
+  com.wpconnect:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: unknown
+    url: https://play.google.com/store/apps/details?id=com.wpconnect&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:37+00:00'
+  com.yemeni.phones:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: unknown
+    ads: unknown
+    url: https://play.google.com/store/apps/details?id=com.yemeni.phones&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:49+00:00'
+  dalily.caller.ids:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: unknown
+    ads: present
+    url: https://play.google.com/store/apps/details?id=dalily.caller.ids&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:39+00:00'
+  id.caller.viewcaller:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=id.caller.viewcaller&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:50+00:00'
+  net.getcaller.getcaller:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=net.getcaller.getcaller&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:50+00:00'
+  org.mistergroup.shouldianswer:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: unknown
+    url: https://play.google.com/store/apps/details?id=org.mistergroup.shouldianswer&hl=en&gl=US
+    checked_at: '2026-12-31T11:57:52+00:00'
+  phonenumbertracker.thropical.tool:
+    status: unavailable
+    error: Listing description not available
+    url: https://play.google.com/store/apps/details?id=phonenumbertracker.thropical.tool&hl=en&gl=US
+    checked_at: '2026-12-31T11:58:02+00:00'
+  virtual.safe.guard.com:
+    status: available
+    account:
+      value: unknown
+      evidence: []
+    search:
+      value: unknown
+      evidence: []
+    in_app_purchases: present
+    ads: present
+    url: https://play.google.com/store/apps/details?id=virtual.safe.guard.com&hl=en&gl=US
+    checked_at: '2026-12-31T11:58:04+00:00'

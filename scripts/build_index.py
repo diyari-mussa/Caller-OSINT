@@ -14,6 +14,16 @@ SCHEMA_PATH = ROOT / "schema" / "tool.schema.json"
 TOOLS_DIR = ROOT / "catalog" / "tools"
 INDEX_PATH = ROOT / "catalog" / "INDEX.md"
 README_PATH = ROOT / "README.md"
+ACCESS_AUDIT_PATH = ROOT / "catalog" / "access_audit.yaml"
+
+
+def load_access_audit() -> dict:
+    if not ACCESS_AUDIT_PATH.exists():
+        return {}
+    report = yaml.safe_load(ACCESS_AUDIT_PATH.read_text(encoding="utf-8"))
+    if not isinstance(report, dict) or report.get("version") != 1 or not isinstance(report.get("apps"), dict):
+        raise ValueError(f"Invalid access audit: {ACCESS_AUDIT_PATH}")
+    return report
 
 
 def load_schema() -> dict:
@@ -135,7 +145,58 @@ def html_text(value: str) -> str:
     return value.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
 
 
-def tool_table(records: list[dict]) -> str:
+def access_summary(record: dict, audit: dict) -> str:
+    """Keep historical observations and automated listing claims distinct."""
+    origin = "historical notes" if record.get("source") == "manual_spreadsheet" else "earlier listing"
+    date = record.get("reviewed_at") or record.get("snapshot_date", "")
+    source = f"{origin}, {date}" if date else origin
+    accounts = {"required": "Account required", "optional": "Account optional", "none": "No account required"}
+    searches = {"yes": "Paid search required", "no": "Free search available"}
+    account = accounts.get(record.get("account_required"))
+    search = searches.get(record.get("premium_required_for_search"))
+    if origin == "earlier listing":
+        account = {"required": "Account required (claimed)", "optional": "Account optional (claimed)",
+                   "none": "No account required (claimed)"}.get(record.get("account_required"))
+        search = {"yes": "Paid search required (claimed)", "no": "Free search advertised"}.get(
+            record.get("premium_required_for_search")
+        )
+    account_parts = [f"{account} ({source})"] if account else []
+    registration = record.get("registration", [])
+    if account == "Account required" and registration:
+        labels = {"phone_sms": "phone + SMS", "phone_unverified": "phone", "email": "email",
+                  "google": "Google", "facebook": "Facebook", "username": "username"}
+        methods = [labels[item] for item in registration if item in labels]
+        if methods:
+            account_parts.append("Registration: " + ", ".join(methods))
+    search_parts = [f"{search} ({source})"] if search else []
+    listing = audit.get("apps", {}).get(record.get("package_id"), {})
+    if listing.get("status") == "available":
+        listing_date = listing.get("checked_at") or audit.get("checked_at", "")
+        listing_source = f"listing, {listing_date[:10]}, {audit.get('country', '?')}"
+        listed_account = {"none": "No account required", "optional": "Account optional",
+                          "required": "Account required", "conflicting": "Conflicting account claims"}
+        listed_search = {"free": "Free search advertised", "paid": "Paid search advertised",
+                         "conflicting": "Conflicting search-price claims"}
+        account_claim = listed_account.get(listing.get("account", {}).get("value"))
+        search_claim = listed_search.get(listing.get("search", {}).get("value"))
+        if account_claim:
+            account_parts.append(f"{account_claim} ({listing_source})")
+        if search_claim:
+            search_parts.append(f"{search_claim} ({listing_source})")
+    parts = account_parts or ["Account: unknown"]
+    parts += search_parts or ["Search cost: unknown"]
+    model = record.get("price_model")
+    if model and model != "unknown":
+        parts.append(f"App pricing: {model} ({source})")
+    if listing.get("in_app_purchases") == "present":
+        parts.append("In-app purchases advertised")
+    if record.get("contacts_upload") in {"required", "optional"}:
+        parts.append(f"Contact upload {record['contacts_upload']} ({source})")
+    return "; ".join(parts)
+
+
+def tool_table(records: list[dict], audit: dict | None = None) -> str:
+    audit = audit or {}
     name_counts = Counter(record["play_store_name"] for record in records)
     ordered = sorted(records, key=lambda item: display_name(item, name_counts).casefold())
     rows = []
@@ -148,11 +209,13 @@ def tool_table(records: list[dict]) -> str:
         )
         name = html_text(display_name(record, name_counts))
         url = html_text(record["play_store_url"])
+        access = html_text(access_summary(record, audit))
         rows.append(
             "<tr>"
             f'<td width="64">{icon_html}</td>'
             f"<td>{name}</td>"
             f'<td><a href="{url}">{url}</a></td>'
+            f"<td>{access}</td>"
             "</tr>"
         )
     return "\n".join(
@@ -163,6 +226,7 @@ def tool_table(records: list[dict]) -> str:
             '<th width="64"></th>',
             '<th align="left">App Name</th>',
             '<th align="left">URL</th>',
+            '<th align="left">Account &amp; pricing</th>',
             "</tr>",
             "</thead>",
             "<tbody>",
@@ -186,7 +250,10 @@ def search_tools(records: list[dict], lookup_status: str) -> list[dict]:
     ]
 
 
-def render_catalog(records: list[dict], tools_link: str) -> str:
+def render_catalog(records: list[dict], tools_link: str, audit: dict | None = None) -> str:
+    if audit is None:
+        audit = load_access_audit()
+    audit_link = "catalog/access_audit.yaml" if tools_link == "catalog/tools/" else "access_audit.yaml"
     lines = [
         "# Caller OSINT",
         "",
@@ -201,16 +268,21 @@ def render_catalog(records: list[dict], tools_link: str) -> str:
         "vary. A returned name is not proof of identity. Review each app's privacy policy and "
         "contact-sharing requirements before use.",
         "",
+        "Account and pricing details distinguish historical notes from automated store-listing "
+        "claims. Store claims are not app tests; a free download or in-app purchases do not "
+        "establish the cost of a search. Unknown means not established. "
+        f"See the [listing audit]({audit_link}) for dates, evidence and failed checks.",
+        "",
         f"Known non-working or unsuitable apps remain in [`{tools_link}`]({tools_link}) "
         "but are excluded from these tables. See individual records for evidence and privacy notes.",
         "",
         "### Previously tested for number search",
         "",
-        tool_table(search_tools(records, "works")),
+        tool_table(search_tools(records, "works"), audit),
         "",
         "### Advertised number-to-name search (untested)",
         "",
-        tool_table(search_tools(records, "untested")),
+        tool_table(search_tools(records, "untested"), audit),
         "",
     ]
     return "\n".join(lines)
@@ -222,7 +294,9 @@ def render_index(records: list[dict]) -> str:
 
 def render_readme(records: list[dict]) -> str:
     return render_catalog(records, "catalog/tools/") + (
-        "\nAfter editing a record, run `python scripts/build_index.py`.\n"
+        "\nAfter editing a record, run `python scripts/build_index.py`. "
+        "See [`docs/access-audit.md`](docs/access-audit.md) for the listing audit "
+        "and assisted emulator review.\n"
     )
 
 

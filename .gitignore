@@ -3,3 +3,8 @@
 
 __pycache__/
 *.pyc
+
+# Assisted device observations may contain locally sensitive information.
+catalog/access_audit.yaml.tmp
+catalog/access_device_audit.yaml
+catalog/access_device_audit.yaml.tmp
