@@ -1,0 +1,46 @@
+package_id: com.callblocker.whocalledme
+play_store_name: Caller ID, Phone Number Lookup
+installed_name: Caller ID, Phone Number Lookup
+play_store_url: https://play.google.com/store/apps/details?id=com.callblocker.whocalledme
+developer_name: aunumber
+icon_url: https://play-lh.googleusercontent.com/Ru8LPl87-1oILSFcosE4aqB_VMDM1SMDoJIu1oDElST54EPqdc233yYT-x5e0TNBM37ffS6kc8O-PeGAKhKq=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 50M+
+rating: 4.32
+ratings_count: 343110
+ads: present
+price_model: unknown
+last_updated: '2026-12-16'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: hybrid
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+account_required: unknown
+registration: []
+premium_required_for_search: unknown
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.callblocker.whocalledme
+  summary: 'Listing states: "You can copy any number you see and put it into the search box."'
+  observed_at: '2026-12-31'
+osint_notes: The listing says number search identifies who called and displays caller ID and more details.
+  It says location is at state/city level, not live GPS. Listing claims only; no in-app search was tested.
+  Installed app label not independently checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://www.aunumber.com/privacy.html
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

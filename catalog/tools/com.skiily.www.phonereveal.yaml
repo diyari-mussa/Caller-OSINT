@@ -1,0 +1,49 @@
+package_id: com.skiily.www.phonereveal
+play_store_name: Phone Reveal
+installed_name: Phone Reveal
+play_store_url: https://play.google.com/store/apps/details?id=com.skiily.www.phonereveal
+developer_name: Skiily LLC
+official_website: https://www.skiily.com
+icon_url: https://play-lh.googleusercontent.com/6ax-eo82dmeVjOi2ebMUcmR-dFBLdBPDQpT37AyFN1lkSkWQdsX5lDLuOBD68pBlMsHbYb_Ic8bYZRO3yUHW=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 500K+
+rating: 4.47
+ratings_count: 9816
+ads: present
+price_model: free
+last_updated: '2026-03-29'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: reverse_lookup
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+coverage_notes: Listing says US and Canadian numbers with the +1 country code only.
+account_required: none
+registration:
+- none
+premium_required_for_search: 'no'
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.skiily.www.phonereveal
+  summary: 'Listing states: "Enter a phone number, and the app will attempt to lookup the name."'
+  observed_at: '2026-12-31'
+osint_notes: The listing says both cell phones and landlines are supported, and results may omit the name.
+  Listing claims only; no in-app search was tested. Installed app label not independently checked; store
+  title used.
+outputs_confidence: inferred
+privacy_policy_url: https://skiily.com/privacy/reveal.html
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

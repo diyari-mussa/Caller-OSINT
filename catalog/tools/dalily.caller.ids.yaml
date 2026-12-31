@@ -1,0 +1,49 @@
+package_id: dalily.caller.ids
+play_store_name: دليلي Dalily
+installed_name: دليلي Dalily
+play_store_url: https://play.google.com/store/apps/details?id=dalily.caller.ids
+developer_name: PhoneBook Tm
+official_website: https://phonebookapp.xyz/Dalily
+icon_url: https://play-lh.googleusercontent.com/2h5VUghwAzWetaTZLTJB2CFjIKIRDeDxQQyi3S4hG73hrW7yxn2x0vO1OSvZgaYouc6AksgQsMyPp51b1O3RCOw=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 500K+
+rating: 4.08
+ratings_count: 4683
+ads: present
+price_model: unknown
+last_updated: '2026-07-29'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: hybrid
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+coverage_notes: Listing describes records across the Middle East and North Africa.
+account_required: unknown
+registration: []
+premium_required_for_search: unknown
+contacts_upload: required
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=dalily.caller.ids
+  summary: 'Listing states: "Search for any mobile numbers by entering the number in the search box or
+    selecting the number from the unknown call log or contacts list within the app."'
+  observed_at: '2026-12-31'
+osint_notes: The listing describes discovering names via phone search and explicitly says uploading and
+  sharing contacts is required to enhance the search engine. Listing claims only; no in-app search was
+  tested. Installed app label not independently checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://dalily.phonebookapp.xyz/Privacy/en
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

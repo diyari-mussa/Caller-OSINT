@@ -1,0 +1,49 @@
+package_id: net.getcaller.getcaller
+play_store_name: 'Getcaller: Caller ID & Lookup'
+installed_name: 'Getcaller: Caller ID & Lookup'
+play_store_url: https://play.google.com/store/apps/details?id=net.getcaller.getcaller
+developer_name: Cloudladder OU
+official_website: https://getcaller.net
+icon_url: https://play-lh.googleusercontent.com/buDhGyubCrbsedmTH4GtlOvMz3jIMdqXvtdG6HvEDh9eYLGJz4O5QQAYcVTuxPNqLKAl_47eQMmwnRNib6qUteM=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 100K+
+rating: 4.33
+ratings_count: 4702
+ads: present
+price_model: freemium
+last_updated: '2026-12-28'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: hybrid
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+account_required: unknown
+registration: []
+premium_required_for_search: 'no'
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=net.getcaller.getcaller
+  summary: 'Listing states: "Getcaller helps you understand unknown calls and search phone numbers before
+    you call back — showing the name behind unknown numbers when caller information is available, and
+    warning you about likely spam."'
+  observed_at: '2026-12-31'
+osint_notes: The listing says results are not guaranteed for every number; free use is limited and paid
+  plans increase search limits. Listing claims only; no in-app search was tested. Installed app label
+  not independently checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://getcaller.net/privacy-policy
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

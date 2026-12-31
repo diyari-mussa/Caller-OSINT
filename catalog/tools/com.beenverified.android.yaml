@@ -1,0 +1,45 @@
+package_id: com.beenverified.android
+play_store_name: BeenVerified Background Search
+installed_name: BeenVerified Background Search
+play_store_url: https://play.google.com/store/apps/details?id=com.beenverified.android
+developer_name: BeenVerified.com
+icon_url: https://play-lh.googleusercontent.com/UM3vCj50B8driDYpmQvBiiPmh-TXpErlzv_P1n8AJWCjpBZHskReZqfsdC9idvpS0umE9knCRNfnFfPHALm8Ow=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 1M+
+rating: 4.39
+ratings_count: 26695
+ads: unknown
+price_model: freemium
+last_updated: '2026-12-17'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: reverse_lookup
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+account_required: unknown
+registration: []
+premium_required_for_search: unknown
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.beenverified.android
+  summary: 'Listing states: "Use our reverse phone search to try and identify the owner."'
+  observed_at: '2026-12-31'
+osint_notes: The listing describes phone-number search for the owner of a phone number; it also offers
+  paid public-record features. Listing claims only; no in-app search was tested. Installed app label not
+  independently checked; store title used.
+outputs_confidence: inferred
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

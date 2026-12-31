@@ -173,7 +173,20 @@ def tool_table(records: list[dict]) -> str:
     )
 
 
-def render_index(records: list[dict]) -> str:
+def search_tools(records: list[dict], lookup_status: str) -> list[dict]:
+    """Select manual phone searches, excluding rejected or known-bad records."""
+    return [
+        record
+        for record in records
+        if record["status"] != "rejected"
+        and record["lookup_status"] == lookup_status
+        and record["lookup_mode"] in {"manual_search", "both"}
+        and "phone_number" in record["inputs"]
+        and (lookup_status != "untested" or "caller_name" in record["outputs"])
+    ]
+
+
+def render_catalog(records: list[dict], tools_link: str) -> str:
     lines = [
         "# Caller OSINT",
         "",
@@ -181,26 +194,36 @@ def render_index(records: list[dict]) -> str:
         "",
         "## Mobile tools",
         "",
-        tool_table(records),
+        "The first table contains historical tests of phone-number search; those notes do not "
+        "always confirm that a name was returned. The second table contains apps whose store "
+        "listings advertise number-to-name search but which have not been tested.",
+        "Results can be missing, outdated or incorrect, and coverage, registration and pricing "
+        "vary. A returned name is not proof of identity. Review each app's privacy policy and "
+        "contact-sharing requirements before use.",
+        "",
+        f"Known non-working or unsuitable apps remain in [`{tools_link}`]({tools_link}) "
+        "but are excluded from these tables. See individual records for evidence and privacy notes.",
+        "",
+        "### Previously tested for number search",
+        "",
+        tool_table(search_tools(records, "works")),
+        "",
+        "### Advertised number-to-name search (untested)",
+        "",
+        tool_table(search_tools(records, "untested")),
         "",
     ]
     return "\n".join(lines)
+
+
+def render_index(records: list[dict]) -> str:
+    return render_catalog(records, "tools/")
 
 
 def render_readme(records: list[dict]) -> str:
-    lines = [
-        "# Caller OSINT",
-        "",
-        "Caller-ID and reverse-phone apps for OSINT investigators.",
-        "",
-        "## Mobile tools",
-        "",
-        tool_table(records),
-        "",
-        "Test notes stay in [`catalog/tools/`](catalog/tools/). After editing a record, run `python scripts/build_index.py`.",
-        "",
-    ]
-    return "\n".join(lines)
+    return render_catalog(records, "catalog/tools/") + (
+        "\nAfter editing a record, run `python scripts/build_index.py`.\n"
+    )
 
 
 def main() -> None:

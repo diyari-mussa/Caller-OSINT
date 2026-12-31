@@ -1,0 +1,48 @@
+package_id: ai.naam.android.app
+play_store_name: 'Naam: Caller ID & Block'
+installed_name: 'Naam: Caller ID & Block'
+play_store_url: https://play.google.com/store/apps/details?id=ai.naam.android.app
+developer_name: Naam App
+official_website: https://naam.ai
+icon_url: https://play-lh.googleusercontent.com/Tt96K5UjbLIaL9lYVRmYZO8-i3OcDiz1mZaAdvK16tYrnb_0_zMp5XSA6inNLlIfKiQGFlRfwoP3s4OTOZw5=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 500K+
+rating: 4.83
+ratings_count: 1856
+ads: unknown
+price_model: unknown
+last_updated: '2026-12-14'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: hybrid
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+account_required: unknown
+registration: []
+premium_required_for_search: unknown
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=ai.naam.android.app
+  summary: 'Listing states: "Whether you''re receiving a call from an unfamiliar number or checking a
+    number before calling, Naam helps you know who may be on the other end."'
+  observed_at: '2026-12-31'
+osint_notes: The listing describes number lookup and caller names, says it now serves users internationally,
+  and says it does not sync contacts. Listing claims only; no in-app search was tested. Installed app
+  label not independently checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://naam.ai/privacy
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

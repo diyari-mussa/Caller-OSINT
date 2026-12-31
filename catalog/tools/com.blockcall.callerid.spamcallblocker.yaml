@@ -1,0 +1,47 @@
+package_id: com.blockcall.callerid.spamcallblocker
+play_store_name: Caller ID & Number Locator App
+installed_name: Caller ID & Number Locator App
+play_store_url: https://play.google.com/store/apps/details?id=com.blockcall.callerid.spamcallblocker
+developer_name: The Appstation
+official_website: https://xb21fae9f.app-ads-txt.com/
+icon_url: https://play-lh.googleusercontent.com/m8tg2MK1DPWR0kKo05iAF7tKsVqV3FnB1eKbSEjdDlt1MoTfyaMh5snOdPRkmtXOMi_KF_2FGFMBKma72GoQzA=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 10M+
+rating: 4.29
+ratings_count: 186237
+ads: present
+price_model: unknown
+last_updated: '2026-10-16'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: hybrid
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+account_required: unknown
+registration: []
+premium_required_for_search: unknown
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.blockcall.callerid.spamcallblocker
+  summary: 'Listing states: "With our reverse Phone Number lookup feature, simply enter the number to
+    find out who it belongs to, whether it''s a call or a text."'
+  observed_at: '2026-12-31'
+osint_notes: The listing labels this feature 'Find Name & Information by Numbers'. Listing claims only;
+  no in-app search was tested. Installed app label not independently checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://sites.google.com/view/blockcall-privacy-policy/home
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

@@ -1,0 +1,49 @@
+package_id: com.freedataservices.truepeoplesearch
+play_store_name: TruePeopleSearch.com
+installed_name: TruePeopleSearch.com
+play_store_url: https://play.google.com/store/apps/details?id=com.freedataservices.truepeoplesearch
+developer_name: TruePeopleSearch.com
+official_website: https://www.truepeoplesearch.com
+icon_url: https://play-lh.googleusercontent.com/12kFsgQnPhyVjl051ceOLOWkaFB5Ou50FYByQAfg1lSuMKfsWP3_CPS6J9-P2jmCvljtdpeFpj8mLi_DlK74=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 500K+
+rating: 3.86
+ratings_count: 3236
+ads: present
+price_model: free
+last_updated: '2025-12-03'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: reverse_lookup
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+coverage_notes: The listing focuses on US people and phone records.
+account_required: none
+registration:
+- none
+premium_required_for_search: 'no'
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.freedataservices.truepeoplesearch
+  summary: 'Listing states: "Just enter a telephone number with area code and find out who owns the number."'
+  observed_at: '2026-12-31'
+osint_notes: The listing explicitly includes cell-phone reverse lookup and says its searches are free
+  without signup. Listing claims only; no in-app search was tested. Installed app label not independently
+  checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://www.truepeoplesearch.com/privacy
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

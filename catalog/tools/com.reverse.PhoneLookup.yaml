@@ -1,0 +1,48 @@
+package_id: com.reverse.PhoneLookup
+play_store_name: Reverse Phone Lookup — rLookup
+installed_name: Reverse Phone Lookup — rLookup
+play_store_url: https://play.google.com/store/apps/details?id=com.reverse.PhoneLookup
+developer_name: Wios
+official_website: https://wios.com/
+icon_url: https://play-lh.googleusercontent.com/EfsOSq9skkryeVvLJ2NlxXrOGnjrzQ77KNVWXRCkrWnmR2G7XMMjpm_ZiYHY4YgQmPCDXMz8bhGaqH7GYV3R=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 100K+
+rating: 3.9
+ratings_count: 4250
+ads: present
+price_model: freemium
+last_updated: '2026-12-21'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: reverse_lookup
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+coverage_notes: Listing describes US and Canadian cell phones and landlines; some VoIP numbers are supported.
+account_required: unknown
+registration: []
+premium_required_for_search: 'no'
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.reverse.PhoneLookup
+  summary: 'Listing states: "To initiate a lookup, you must enter a valid 10-digit phone number."'
+  observed_at: '2026-12-31'
+osint_notes: The listing says results may include the name of an individual or business; basic caller-ID
+  lookup is free and some features are paid. Listing claims only; no in-app search was tested. Installed
+  app label not independently checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://rlookup.com/docs/privacy.html
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

@@ -1,0 +1,44 @@
+package_id: com.truecaller.slim
+play_store_name: 'Truecaller Lite: Caller ID'
+installed_name: 'Truecaller Lite: Caller ID'
+play_store_url: https://play.google.com/store/apps/details?id=com.truecaller.slim
+developer_name: Truecaller
+icon_url: https://play-lh.googleusercontent.com/N9gF7UOXPwUKfend3u2dX1vvoyPxYQtKtG3tpDXoX14GGl4xi0H02NtgCzuxnNB09HGyHLp7DGPAdYONVTLJGA=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 500K+
+ads: present
+price_model: unknown
+last_updated: '2026-12-11'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: hybrid
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+account_required: unknown
+registration: []
+premium_required_for_search: unknown
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.truecaller.slim
+  summary: 'Listing states: "Search for any number to instantly reveal the name and details behind it."'
+  observed_at: '2026-12-31'
+osint_notes: The listing also says a number can be copied from a call log or message and searched directly
+  in the app. This is the separate Lite app. Listing claims only; no in-app search was tested. Installed
+  app label not independently checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://www.truecaller.com/privacy-policy
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

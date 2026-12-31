@@ -1,0 +1,48 @@
+package_id: com.numberguru
+play_store_name: 'NumberGuru: Spam & Caller ID'
+installed_name: 'NumberGuru: Spam & Caller ID'
+play_store_url: https://play.google.com/store/apps/details?id=com.numberguru
+developer_name: The NumberGuru LLC
+official_website: https://www.numberguru.com
+icon_url: https://play-lh.googleusercontent.com/Hn5aj0Ve4b3Qei4GhQsS2RoB7EMmEAT5gnlBVYXc8RQDX1ALy9GX3vj0hEKUb2K9Dh2OeEXOiqq6VSPQJOKzOA=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 10K+
+rating: 3.52
+ratings_count: 148
+ads: unknown
+price_model: freemium
+last_updated: '2026-12-15'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: hybrid
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+account_required: unknown
+registration: []
+premium_required_for_search: unknown
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.numberguru
+  summary: 'Listing states: "Search a number in our reverse phone number lookup directory and let the
+    NumberGuru do the work!"'
+  observed_at: '2026-12-31'
+osint_notes: The listing says phone reports may include the possible owner and line type, and notes premium
+  public-record reports. Listing claims only; no in-app search was tested. Installed app label not independently
+  checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://www.numberguru.com/privacy-policy/
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

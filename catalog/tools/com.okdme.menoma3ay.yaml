@@ -1,0 +1,49 @@
+package_id: com.okdme.menoma3ay
+play_store_name: MenoM3ay - منو معاي
+installed_name: MenoM3ay - منو معاي
+play_store_url: https://play.google.com/store/apps/details?id=com.okdme.menoma3ay
+developer_name: MenoMa3ay - منو معاي
+official_website: https://www.menom3ay.com
+icon_url: https://play-lh.googleusercontent.com/f0SRVGuyxZaQTmq-btfQvijx0vbbFDdSPLFcvCMSgOXKDUt0nT07u281ufOBU64nXKeBoblfZZ4engTQhXkCGA=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 500K+
+rating: 3.47
+ratings_count: 11159
+ads: unknown
+price_model: freemium
+last_updated: '2026-11-02'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: hybrid
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+coverage_notes: Listing targets the Middle East and North Africa.
+account_required: unknown
+registration: []
+premium_required_for_search: unknown
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.okdme.menoma3ay
+  summary: 'Listing states: "Find out who is calling you by simply searching the number, ensuring you’re
+    always informed before answering."'
+  observed_at: '2026-12-31'
+osint_notes: The listing describes search by number and caller-name identification for users in the Middle
+  East and North Africa. Listing claims only; no in-app search was tested. Installed app label not independently
+  checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://www.menom3ay.com/privacy-policy
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

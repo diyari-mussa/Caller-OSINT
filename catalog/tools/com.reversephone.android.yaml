@@ -1,0 +1,50 @@
+package_id: com.reversephone.android
+play_store_name: ReversePhone | Number Lookup
+installed_name: ReversePhone | Number Lookup
+play_store_url: https://play.google.com/store/apps/details?id=com.reversephone.android
+developer_name: ReversePhone, LLC
+official_website: https://www.reversephone.com/
+icon_url: https://play-lh.googleusercontent.com/wtdjxXuSfv1LbDe5jT9QjnMyoqfjinnohIAtJerw8v94VKcZdbKrHsk3Gkte_sdgxmtv-eAIisMnioTQjWM7Pg=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 10K+
+rating: 4.0
+ratings_count: 155
+ads: unknown
+price_model: freemium
+last_updated: '2026-12-02'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: hybrid
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+account_required: unknown
+registration: []
+premium_required_for_search: unknown
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.reversephone.android
+  summary: 'Listing states: "Just enter the unknown phone number into the search box and the lookup matches
+    the phone number with publicly available information about who may be calling, including their first
+    and last name, age, registered number location in a city or state, or whatever else may be available
+    for that number."'
+  observed_at: '2026-12-31'
+osint_notes: The listing says the service can search cell phones and landlines, and results can include
+  a possible owner name. Listing claims only; no in-app search was tested. Installed app label not independently
+  checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://www.reversephone.com/privacy-policy/_app_android/
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

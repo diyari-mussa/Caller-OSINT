@@ -1,0 +1,47 @@
+package_id: callerfind.number.locator
+play_store_name: 'Caller ID: Phone Number Lookup'
+installed_name: 'Caller ID: Phone Number Lookup'
+play_store_url: https://play.google.com/store/apps/details?id=callerfind.number.locator
+developer_name: AlinaDev.inc
+official_website: https://www.amozik.com/
+icon_url: https://play-lh.googleusercontent.com/FTUeFQDdksghkEQ-mO22cKs6fGvDjSs9zTJMhSAa2QwrpAh8H07t6uZY0qlrWEZ4vYMm-uHG0gHtmltNEh3g=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 1M+
+rating: 3.65
+ratings_count: 11387
+ads: present
+price_model: unknown
+last_updated: '2026-09-16'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: reverse_lookup
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+account_required: unknown
+registration: []
+premium_required_for_search: unknown
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=callerfind.number.locator
+  summary: 'Listing states: "Enter the phone number to see the name associated with it when available."'
+  observed_at: '2026-12-31'
+osint_notes: The listing explicitly says a number may have country or line-type information even when
+  no name is available, and prefix-based region is not live location. Listing claims only; no in-app search
+  was tested. Installed app label not independently checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://amozik.com/Caller-Id/privacy-policy/
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

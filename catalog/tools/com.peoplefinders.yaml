@@ -1,0 +1,48 @@
+package_id: com.peoplefinders
+play_store_name: 'PeopleFinders: People Search'
+installed_name: 'PeopleFinders: People Search'
+play_store_url: https://play.google.com/store/apps/details?id=com.peoplefinders
+developer_name: PEOPLEFINDERS, LLC
+official_website: https://www.peoplefinders.com
+icon_url: https://play-lh.googleusercontent.com/OB-y2nQaP9ZxrZivQrKGa0WQcbKhoBhE7YCAqGIoi7xrO9gjWkLyWsX1O4pvsvKnWFeOsCqqRLSR1Z6tflD8=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 100K+
+rating: 4.12
+ratings_count: 3264
+ads: unknown
+price_model: freemium
+last_updated: '2026-10-31'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: reverse_lookup
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+account_required: unknown
+registration: []
+premium_required_for_search: unknown
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.peoplefinders
+  summary: 'Listing states: "With the PeopleFinders mobile app, quickly access public records by starting
+    with a phone number or address."'
+  observed_at: '2026-12-31'
+osint_notes: The listing says phone-number lookup can identify the person or business calling or texting.
+  Listing claims only; no in-app search was tested. Installed app label not independently checked; store
+  title used.
+outputs_confidence: inferred
+privacy_policy_url: https://www.peoplefinders.com/about/privacy
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

@@ -1,0 +1,51 @@
+package_id: com.orave.ReverseLookup
+play_store_name: 'Reverse Lookup: Phone Search'
+installed_name: 'Reverse Lookup: Phone Search'
+play_store_url: https://play.google.com/store/apps/details?id=com.orave.ReverseLookup
+developer_name: Orave Technologies
+official_website: https://onlinereverselookup.com/
+icon_url: https://play-lh.googleusercontent.com/cDKQ9chUxyvi_QjJv2S_bGUu4ilNa70hS7V-otU6TeJzarw1YoxbWAsd3dvDU19ZiSAIpdI2TygdJ71ELXuDTu4=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 1M+
+rating: 4.47
+ratings_count: 29575
+ads: present
+price_model: free
+last_updated: '2026-09-18'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: reverse_lookup
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+coverage_notes: Listing describes US and Canadian standard 10-digit numbers, including mobile and landline
+  numbers.
+account_required: none
+registration:
+- none
+premium_required_for_search: 'no'
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.orave.ReverseLookup
+  summary: 'Listing states: "To look up a phone number, you must enter a valid 10-digit phone number or
+    copy one from your phone''s call log and paste it into the provided phone number text field."'
+  observed_at: '2026-12-31'
+osint_notes: The listing says searches can return a name or caller ID and support US and Canadian cell
+  phones and landlines. Listing claims only; no in-app search was tested. Installed app label not independently
+  checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://onlinereverselookup.com/terms-privacy/
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

@@ -1,0 +1,47 @@
+package_id: com.mobiles.numberbookdirectory
+play_store_name: 'NumberBook: Caller ID & Block'
+installed_name: 'NumberBook: Caller ID & Block'
+play_store_url: https://play.google.com/store/apps/details?id=com.mobiles.numberbookdirectory
+developer_name: Number Book
+official_website: https://numberbooksocial.com
+icon_url: https://play-lh.googleusercontent.com/pcsb/AEecphbEtcXP1mF_kxCl6THigLxkdnXIDIMy3UpzgjTB1NO3KKm2y7XPSViUOkb9pmvxQs6TxNqXW3WJlyS0Ex-dxYuUyAZtzLM=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 10M+
+rating: 3.82
+ratings_count: 190448
+ads: present
+price_model: freemium
+last_updated: '2026-12-16'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: hybrid
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+account_required: unknown
+registration: []
+premium_required_for_search: 'no'
+contacts_upload: optional
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.mobiles.numberbookdirectory
+  summary: 'Listing states: "Search any number, or a name, and see who it belongs to."'
+  observed_at: '2026-12-31'
+osint_notes: The listing describes daily free searches, paid plans, and optional contact synchronization;
+  shared names may help identify callers. Listing claims only; no in-app search was tested. Installed
+  app label not independently checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://numberbooksocial.com/privacy
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

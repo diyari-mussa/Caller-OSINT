@@ -1,0 +1,48 @@
+package_id: com.g705
+play_store_name: 'Infgety: CallerID & NumberBook'
+installed_name: 'Infgety: CallerID & NumberBook'
+play_store_url: https://play.google.com/store/apps/details?id=com.g705
+developer_name: PSH-TEAM
+official_website: https://infgety.com
+icon_url: https://play-lh.googleusercontent.com/tOEHmZxDT_pKOp1wHs4ayXHunj4HJUfv9DldrOBZ-hdf-pdonPIARzqd3_PpWvQDRXwblxN7-QHeSVDMFcFP-g=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 1M+
+rating: 4.32
+ratings_count: 18268
+ads: present
+price_model: freemium
+last_updated: '2026-05-13'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: hybrid
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+account_required: unknown
+registration: []
+premium_required_for_search: unknown
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.g705
+  summary: 'Listing states: "Search phone numbers from any country worldwide and uncover names and details
+    instantly."'
+  observed_at: '2026-12-31'
+osint_notes: The listing advertises a global number book with possible names, photos and emails; its worldwide
+  coverage claim is untested. Listing claims only; no in-app search was tested. Installed app label not
+  independently checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://arab-developers.github.io/privacy-policies/infgety
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

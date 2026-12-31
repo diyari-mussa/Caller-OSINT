@@ -1,0 +1,49 @@
+package_id: com.yemeni.phones
+play_store_name: كاشف الارقام اليمنية
+installed_name: كاشف الارقام اليمنية
+play_store_url: https://play.google.com/store/apps/details?id=com.yemeni.phones
+developer_name: Kashef App Team
+official_website: https://yemenkashef.xyz
+icon_url: https://play-lh.googleusercontent.com/9_h7q-K559F2wo1T2tgth2WpySRRAyDfY3sG-uaPJR0yDUKsiJ2wP9H0CK4Ze7C8J5Id0UyPkGDaZb_Jbm32vg=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 10M+
+rating: 3.89
+ratings_count: 257900
+ads: present
+price_model: unknown
+last_updated: '2026-07-06'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: reverse_lookup
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+coverage_notes: The listing describes Yemeni mobile networks and their numbers.
+account_required: unknown
+registration: []
+premium_required_for_search: unknown
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.yemeni.phones
+  summary: 'Listing states: "through the application you can search for any Yemeni mobile number and it
+    will show you all the names registered for this number"'
+  observed_at: '2026-12-31'
+osint_notes: The listing says the app asks users to upload and share contacts to improve search. Whether
+  upload is mandatory has not been verified. Listing claims only; no in-app search was tested. Installed
+  app label not independently checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://yemenkashef.xyz/privacy
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

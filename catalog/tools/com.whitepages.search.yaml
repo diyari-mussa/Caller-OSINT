@@ -1,0 +1,48 @@
+package_id: com.whitepages.search
+play_store_name: Whitepages Search, Find People
+installed_name: Whitepages Search, Find People
+play_store_url: https://play.google.com/store/apps/details?id=com.whitepages.search
+developer_name: Whitepages
+official_website: https://www.whitepages.com
+icon_url: https://play-lh.googleusercontent.com/7a451Ng4wbrTYCfjHJxwjvde-QK56zCgm-1T5pwFvg42mZq8NM-blzdslBZSn7JawqDOyrFZhKyIAX_AZR1aEVg=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 5M+
+rating: 3.83
+ratings_count: 73577
+ads: present
+price_model: freemium
+last_updated: '2026-12-23'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: reverse_lookup
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+account_required: unknown
+registration: []
+premium_required_for_search: unknown
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.whitepages.search
+  summary: 'Listing states: "Use people search to find lost contacts, phone number lookup to identify
+    unknown callers, or free address lookup to find property owners."'
+  observed_at: '2026-12-31'
+osint_notes: The listing describes reverse lookup for cell and landline numbers and returning contact
+  information. It is a separate app from Whitepages Reverse Phone Lookup. Listing claims only; no in-app
+  search was tested. Installed app label not independently checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://www.whitepages.com/data-policy
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

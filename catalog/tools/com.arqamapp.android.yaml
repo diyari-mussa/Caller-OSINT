@@ -1,0 +1,47 @@
+package_id: com.arqamapp.android
+play_store_name: أرقام نمبربوك كاشف الأرقام
+installed_name: أرقام نمبربوك كاشف الأرقام
+play_store_url: https://play.google.com/store/apps/details?id=com.arqamapp.android
+developer_name: نمبر بوك السعودية
+official_website: https://arqamapp.com
+icon_url: https://play-lh.googleusercontent.com/kVGUWvZtnKyKrgNEZ1IxsqZWWOYsSK4d1PcWJUxmgtG--Lp3jG-bcgOPK0_A_KyC_Pm-UHZtwqqDyBa1Da03oA=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 100K+
+ads: present
+price_model: unknown
+last_updated: '2026-09-28'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: hybrid
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+coverage_notes: Listing describes Saudi phone-number searches.
+account_required: unknown
+registration: []
+premium_required_for_search: unknown
+contacts_upload: optional
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.arqamapp.android
+  summary: 'Listing states: "Display names associated with a number, noting that the name may not be official
+    or recent."'
+  observed_at: '2026-12-31'
+osint_notes: The listing describes searches by Saudi mobile number and says contact synchronization is
+  optional and transmits shared contacts when enabled. Listing claims only; no in-app search was tested.
+  Installed app label not independently checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://arqamapp.com/privacy.html
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp

@@ -1,0 +1,48 @@
+package_id: com.reversenumberlookup.app
+play_store_name: Reverse Number Lookup
+installed_name: Reverse Number Lookup
+play_store_url: https://play.google.com/store/apps/details?id=com.reversenumberlookup.app
+developer_name: Apps4Fun Inc.
+official_website: https://apps4funinc.blogspot.com
+icon_url: https://play-lh.googleusercontent.com/MLQdt0fIGZIxe8ywVdlRcUJDt6DifxJYiGb1GpdXFtwqDmv3oI7VQ7-eyQNdjt5xzRts7h1eReleR_sRmNnv_A=s128
+platforms:
+- android
+store: google_play
+also_on: []
+installs_text: 100K+
+rating: 4.24
+ratings_count: 2162
+ads: present
+price_model: free
+last_updated: '2026-12-08'
+listing_status: available
+snapshot_date: '2026-12-31'
+category: hybrid
+inputs:
+- phone_number
+outputs:
+- caller_name
+lookup_mode: manual_search
+lookup_status: untested
+account_required: none
+registration:
+- none
+premium_required_for_search: 'no'
+contacts_upload: unknown
+call_recording: unknown
+community_feedback:
+- source: google_play
+  url: https://play.google.com/store/apps/details?id=com.reversenumberlookup.app
+  summary: 'Listing states: "Enter the Phone Number – Type or paste a number into the search bar."'
+  observed_at: '2026-12-31'
+osint_notes: The listing says search may display the caller name, photo and country, supports mobile and
+  landline numbers, and requires no login. Listing claims only; no in-app search was tested. Installed
+  app label not independently checked; store title used.
+outputs_confidence: inferred
+privacy_policy_url: https://sites.google.com/view/apps4funinc/privacy-policy
+status: proposed
+source: discovery
+proposed_because: Google Play listing advertises manual phone-number search for an associated caller name.
+similar_to:
+- com.truecaller
+- com.melissa.lookupsmobileapp
