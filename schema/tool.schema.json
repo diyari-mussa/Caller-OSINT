@@ -44,7 +44,7 @@
     "developer_name": { "type": "string", "minLength": 1 },
     "developer_notes": { "type": "string" },
     "official_website": { "type": "string" },
-    "icon_url": { "type": "string" },
+    "icon_url": { "type": "string", "description": "Image URL or repository-root-relative icon path." },
     "platforms": {
       "type": "array",
       "minItems": 1,

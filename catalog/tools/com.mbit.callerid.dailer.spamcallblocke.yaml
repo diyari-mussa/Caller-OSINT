@@ -3,6 +3,7 @@ play_store_name: "Caller Id: Dialer, SMS & Block"
 installed_name: "Caller ID Name"
 play_store_url: "https://play.google.com/store/apps/details?id=com.mbit.callerid.dailer.spamcallblocke"
 developer_name: "MBit Music Inc."
+icon_url: "catalog/icons/com.mbit.callerid.dailer.spamcallblocke.png"
 platforms:
   - "android"
 store: "google_play"

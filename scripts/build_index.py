@@ -195,13 +195,15 @@ def access_summary(record: dict, audit: dict) -> str:
     return "; ".join(parts)
 
 
-def tool_table(records: list[dict], audit: dict | None = None) -> str:
+def tool_table(records: list[dict], audit: dict | None = None, icon_prefix: str = "") -> str:
     audit = audit or {}
     name_counts = Counter(record["play_store_name"] for record in records)
     ordered = sorted(records, key=lambda item: display_name(item, name_counts).casefold())
     rows = []
     for record in ordered:
         icon = record.get("icon_url")
+        if icon and not icon.startswith(("https://", "http://")):
+            icon = icon_prefix + icon
         icon_html = (
             f'<img src="{html_text(icon)}" alt="" width="64" height="64">'
             if icon
@@ -212,20 +214,20 @@ def tool_table(records: list[dict], audit: dict | None = None) -> str:
         access = html_text(access_summary(record, audit))
         rows.append(
             "<tr>"
-            f'<td width="64">{icon_html}</td>'
-            f"<td>{name}</td>"
-            f'<td><a href="{url}">{url}</a></td>'
-            f"<td>{access}</td>"
+            f'<td width="64" align="center">{icon_html}</td>'
+            f'<td width="23%" align="left">{name}</td>'
+            f'<td width="12%" align="left"><a href="{url}">Google Play</a></td>'
+            f'<td align="left">{access}</td>'
             "</tr>"
         )
     return "\n".join(
         [
-            "<table>",
+            '<table width="100%">',
             "<thead>",
             "<tr>",
             '<th width="64"></th>',
-            '<th align="left">App Name</th>',
-            '<th align="left">URL</th>',
+            '<th width="23%" align="left">App Name</th>',
+            '<th width="12%" align="left">URL</th>',
             '<th align="left">Account &amp; pricing</th>',
             "</tr>",
             "</thead>",
@@ -254,6 +256,7 @@ def render_catalog(records: list[dict], tools_link: str, audit: dict | None = No
     if audit is None:
         audit = load_access_audit()
     audit_link = "catalog/access_audit.yaml" if tools_link == "catalog/tools/" else "access_audit.yaml"
+    icon_prefix = "" if tools_link == "catalog/tools/" else "../"
     lines = [
         "# Caller OSINT",
         "",
@@ -278,11 +281,11 @@ def render_catalog(records: list[dict], tools_link: str, audit: dict | None = No
         "",
         "### Previously tested for number search",
         "",
-        tool_table(search_tools(records, "works"), audit),
+        tool_table(search_tools(records, "works"), audit, icon_prefix),
         "",
         "### Advertised number-to-name search (untested)",
         "",
-        tool_table(search_tools(records, "untested"), audit),
+        tool_table(search_tools(records, "untested"), audit, icon_prefix),
         "",
     ]
     return "\n".join(lines)

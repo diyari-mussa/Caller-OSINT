@@ -4,6 +4,7 @@ installed_name: "Hiya"
 play_store_url: "https://play.google.com/store/apps/details?id=com.webascender.callerid"
 developer_name: "Hiya Company"
 official_website: "https://www.hiya.com/"
+icon_url: "catalog/icons/com.webascender.callerid.png"
 platforms:
   - "android"
 store: "google_play"
